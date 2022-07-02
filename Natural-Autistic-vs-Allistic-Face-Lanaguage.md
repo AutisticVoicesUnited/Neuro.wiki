@@ -14,10 +14,10 @@ Your "face language" is part of the Autsitic spectrum and how much you do overal
 This concept is generally reserved for Captain Holt and Ron Swanson. 
 
 
+!["Captain Holt &quot;I've never been happier&quot; "](https://github.com/AutisticVoicesUnited/Neuro/blob/main/images/gifs/brooklyn-99.gif)
+![holt-im-devastated](https://user-images.githubusercontent.com/108563306/176992951-c039a4ff-1d0f-424e-a610-b681557ec1b8.gif)
 
-<span class="entity-video-gif"><video autoplay loop controls poster="https://pbs.twimg.com/tweet_video_thumb/FUL6d8UXsAE89i7.jpg"><source src="https://video.twimg.com/tweet_video/FUL6d8UXsAE89i7.mp4" type="video/mp4"><img alt="Captain Holt &quot;I've never been happier&quot; " src="https://pbs.twimg.com/tweet_video_thumb/FUL6d8UXsAE89i7.jpg"></video></span>
---
-  | <sup class="tw-permalink"><i class="fas fa-link"></i></sup>
+
 
 
  
