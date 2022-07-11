@@ -6,9 +6,9 @@ On Autism, Historical Figures, and Modern Revolutionaries.
 Autism is a vast spectrum but it does have some fundamental qualities:
 
 * We have "restricted interests" 
-- We buck the system 
-- We think differently 
-- We are, when we are "certain", _**absolutely**_ _**fearless.**_
+* We buck the system 
+* We think differently 
+* We are, when we are "certain", _**absolutely**_ _**fearless.**_
 
 The nature of the Autistic spectrum is that _**anyone**_ could be Autisitc. 
 
@@ -17,10 +17,10 @@ Autism does not mean you have super powers, it does not mean that you are smart 
 _**any**_ _**person**_ who _**stands**_ _**out**_ as 
 
 * Passionate 
-- Driven
-- Focused on a specific field 
-- Revolutionary 
-- _**fearless**_ 
+* Driven
+* Focused on a specific field 
+* Revolutionary 
+* _**fearless**_ 
 
 Is statistically _**more**_ _**likely**_ to be Autistic than Allistic. 
 And you are either _**ignorant**_ or a _**biggot**_ if you think otherwise.
@@ -86,7 +86,7 @@ Now we are going to be fast and loose with some figures here, but this is just p
 
 According to what I just looked up 27 is the average age of an Olympain (in the _**us)**_
 
-Now, is the sad part, Autistic People tend to die young. This article put the age at around 36 https://t.co/EyPWgixwLd
+<a href="https://t.co/EyPWgixwLd">Now, is the sad part, Autistic People tend to die young. This article put the age at around 36 </a>
 
 What this means is that there are a _**lot**_ more young Autistic people than old Autistic people.
 
@@ -100,11 +100,11 @@ Lets speculate, completely hypothetically that 25% of the 2022 Olympians are Aut
 
 That is 0.0071%
 
-_**or,**_ 1 in 14000 Autistic people. 
+<a href="https://t.co/sKTI4tKRbY.">_**or,**_ 1 in 14000 Autistic people. 
 
 For comparision, According to Wikipedia, Savants occur in 1 in 10 to 1 in 200 Autistic people. 
 
-https://t.co/sKTI4tKRbY.
+</a>
 
 It is _**beyond**_ reasonable to assume 25% of the 2020 Olympians are Autistic as that would only be 1 in 14000 members of the assumed Age Appropriate Autistics in the Global Population that year.
 
@@ -118,11 +118,11 @@ Autistic people make up 2% so that means there are 1500 Autistic people for ever
 
 Those are _**really**_ _**good**_ _**odds.**_
 
-_**tldr:**_ From my analayis of Autism, Statistics, Psychology, etc, I assume _**anyone**_ who stands out is ND until proven otherwise. If they are focused, revolutionary, and fearless I assume Autistic. 
+<a href="https://t.co/K302LASkbi">_**tldr:**_ From my analayis of Autism, Statistics, Psychology, etc, I assume _**anyone**_ who stands out is ND until proven otherwise. If they are focused, revolutionary, and fearless I assume Autistic. 
 
 This statment is my response to those asking for examples. 
 
-https://t.co/K302LASkbi
+</a>
 
 This is _**not**_ a claim that the Autistic have "superpowers."
 
@@ -141,18 +141,18 @@ To assume that Most Autistic people excel or have "super powers" or don't need s
 In an enlightened world, when someone has been 
 
 * focused on their field for years 
-- bucks the system
-- thinks differently 
-- is fearless 
+* bucks the system
+* thinks differently 
+* is fearless 
 
 The _**assumption**_ should be that they _**are**_ Autistic because that is what is _**logical**_ to assume based on the facts about _**autism.**_
 
-For those who think that this is just an Autisic person glorifying Autistic People, here is another, less flattering attribute that often presents itself. 
+<a href="https://t.co/e0sVXwWgVn">For those who think that this is just an Autisic person glorifying Autistic People, here is another, less flattering attribute that often presents itself. 
 
-https://t.co/e0sVXwWgVn
+</a>
 
-Here is our Tapestry of Autism Threads 💚
+<a href="https://t.co/2uN9tNMlJI">Here is our Tapestry of Autism Threads 💚
 
-https://t.co/2uN9tNMlJI
+</a>
 
 <a href="https://twitter.com/x/status/1522627889602170880">Here it the link to this @Twitter thread🧵 </a>
