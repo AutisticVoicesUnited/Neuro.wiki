@@ -29,7 +29,7 @@ This is especially telling when they explore the process of Ron hiring Leslie. H
 
 Then for added laughs there is Perd, the no-metaphor, ultra-literal Autistic news man. Even their plainly Autistic character is executed respectfully
 
-Andy walks the line between _**adhd**_ and _**adhd**_ with Autism. 
+Andy walks the line between Kinetism (ADHD) and Kinetism (ADHD) with Autism. 
 Even the cop that Leslie dates briefly fits Autistic coding.
 Anne is the only character who is consistently Allistics.
 
@@ -157,7 +157,7 @@ They actually appear confused that other people are not similarly capable to the
 
 This one may be stretching it, but studies show that Autistics tend to have a strong connection to animals. The way that many Autistics will talk very seriously about a topic and then drop a tweet about Dog costumes into their timeline is clear evidence of that.
 
-Animals are actually very present in the show, something actually very unusual for _**tv**_ shows due to the expanse and handling.
+Animals are actually very present in the show, something actually very unusual for TV shows due to the expanse and handling.
 
 Regardless we had Champion as a reoccurring “character” and the unforgettable …
 
