@@ -1,5 +1,7 @@
 <a href="https://twitter.com/x/status/1522038130886553603">Here it the link to this @Twitter thread🧵 </a>
 
+![caption](https://video.twimg.com/tweet_video/FR9rBtHXwAEfwRX.mp4)
+
 A lot of Autistic people occasionally ask “Is there Autism without trauma” and yes, yes there is. I have met at least one and there is a model for non-traumatic Autism. 
 
 Unfortunately this is a “luck of birth” kind of thing but it is out there.
