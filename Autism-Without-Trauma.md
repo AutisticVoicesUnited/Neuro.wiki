@@ -1,6 +1,4 @@
-<a href="https://twitter.com/x/status/1522038130886553603">A lot of Autistic people occasionally ask 'Is there Autism without trauma' and yes, yes there is. I have met at least one and there is a model for non-traumatic Autism. 
-
-Unfortunately this is a 'luck of birth' kind of thing but it is out there.</a>
+<a href="https://twitter.com/x/status/1522038130886553603">A lot of Autistic people occasionally ask 'Is there Autism without trauma' and yes, yes there is. I have met at least one and there is a model for non-traumatic Autism. Unfortunately this is a 'luck of birth' kind of thing but it is out there.</a>
 <a href="https://twitter.com/autismsupsoc/status/1522038132711071744">These people are not talked about as being Autistic because, among other reasons:
 
 - These people are out there living their awesome untraumatized lives. 
