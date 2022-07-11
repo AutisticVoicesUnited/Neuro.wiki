@@ -1,7 +1,7 @@
 <a href="https://twitter.com/x/status/1523389124769873921">Here it the link to this @Twitter thread🧵 </a>
 
 
-** Quick notes about Memory especially in regard to the Autistic **
+## Quick notes about Memory especially in regard to the Autistic ##
 
 This is just off the top of my head (my memory)
 
@@ -300,7 +300,7 @@ This might sound paranoid, but interestingly enough, it is only through pattern 
 
 And that leads to Politics .. not going to be political but here it is...
 
-*** On Autistics wondering why Allistics keep trusting bad Politicians ***
+##* On Autistics wondering why Allistics keep trusting bad Politicians ##*
 
 The Human system has not been updated for the modern world. All kinds of things about Humans are not updated to handle the way technology has changed the world around us.
 
@@ -331,7 +331,7 @@ One of the most problematic aspects of the human brain is the illusion that we a
 
 This applies to all of us.
 
-*** Disclaimer on Memory in General ***
+##* Disclaimer on Memory in General ##*
 
 All memories are at their base, a human perception of events stored in a system optimized for ahem replication and self gratificaiton rather than accuracy.
 
@@ -369,4 +369,4 @@ Eidetic Memory or “Photographic Memory” clearly is a deviation from what is 
 
 We think it is safe to assume that _**em**_ is disproportionally present in the Autistic community relative to the Allistic.
 
-<a href="https://twitter.com/x/status/1523389124769873921">Here it the link to this @Twitter thread🧵 </a># 
+<a href="https://twitter.com/x/status/1523389124769873921">Here it the link to this @Twitter thread🧵 </a>
