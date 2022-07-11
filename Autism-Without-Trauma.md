@@ -20,7 +20,7 @@ That is it. It helps a lot if the Autistic drives are supportive of it.
 
 There are many examples of these types of people. 
 
-The most famous example is Olympiats and other high end athletes.
+The most famous example is Olympians and other high end athletes.
 
 I am not saying Autistic people who fit this model can’t have trauma. I am just pointing out the model that can and does manifests adult Autistics without trauma.
 
@@ -103,11 +103,11 @@ Please NEVER assume someone has not experienced trauma.
 
 Because this post is clearly striking a cord I will talk about a second model that leads to non-traumatized Autism that also flies under the radar. 
 
-Autism can manifest as a “Multi-Generational Disability.” https://t.co/eQJoCV2VCb
+Autism can manifest as a “Multigenerational Disability.” https://t.co/eQJoCV2VCb
 
-A multi-generational disability is one that is inheritable. 
+A multigenerational disability is one that is inheritable. 
 
-Any multi-generational can begin to develop a cultural impact on the family if not a group.
+Any multigenerational can begin to develop a cultural impact on the family if not a group.
 
 Societal Pressure like Autistic Empathy can even result in both parents of a child being Autistic without realizing it.
 
@@ -119,7 +119,7 @@ Lots of these parents accepted their children had challenges without having the 
 
 So when challenges occurred, they where there with the support.
 
-Now, if this family also had a multi-generational career path, then they also set up the kid for a stable accommodating job.
+Now, if this family also had a multigenerational career path, then they also set up the kid for a stable accommodating job.
 
 If you want a specific example: 
 
@@ -135,7 +135,7 @@ This model is really just a more focused version of the other when you break it 
 
 2) give them the tools to thrive as an adult.
 
-The aspect of the multi-generational model is that, until someone realizes the family has Autism, no one in the family will question Autistic behaviors in the children as noteworthy. It’s literally normal for that family.
+The aspect of the multigenerational model is that, until someone realizes the family has Autism, no one in the family will question Autistic behaviors in the children as noteworthy. It’s literally normal for that family.
 
 We are putting this collection of threads at the end of our popular threads so that people can find .. a tapestry of threads 😅
 
