@@ -4,7 +4,7 @@
 To: Autism Parent
 From: The Autistic Community
 
-Here is our honest advice on how to not accidently become a biggot and harm your own child.
+Here is our honest advice on how to not accidently become a bigot and harm your own child.
 
 Hi,
 
@@ -265,7 +265,7 @@ A few decades ago, only young white boys where with intense symptoms where being
 
 So the further your demographic is from 20-30 something while male that had well to do parents the more likely it is you have been totally overlooked.
 
-And if you have _**adhc**_ and you have an Autistic child.. you are probably Autistic
+And if you have Kinetism (ADHD) and you have an Autistic child.. you are probably Autistic
 
 If you are female and you have had a "lot of problem" that everyone told you to "get over" and you have an Autistic child.. well, you have a very specific knight to thank for you going through life on "hard mode" while the boys got diagnosed.
 
