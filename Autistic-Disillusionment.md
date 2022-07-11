@@ -5,13 +5,13 @@ Disillusionment is a challenge many Autistic face that is mistaken for depressio
 
 For a year I argued with people that I was not Depressed, that I just became aware of how broken the world was and I had logical and legitimate response. https://t.co/ulf9d8R3iy
 
-I said _**“i**_ know depression and this is _**not**_ depression.” It was not nihilism, it was sadness and acceptance and it is something that Autistics face A _**lot.**_
+I said “I know depression and this is _**not**_ depression.” It was not nihilism, it was sadness and acceptance and it is something that Autistics face A _**lot.**_
 
 We have low cognitive bias, we have difficulty lying to ourselves. 
 
-Even extremely optimistic Autistics are often realists who don’t ignore facts. _**
+Even extremely optimistic Autistics are often realists who don’t ignore facts. 
 
-i**_ am so much stronger now that I have met my Autistic sibs who know this feeling. Who see and speak truth.
+I am so much stronger now that I have met my Autistic sibs who know this feeling. Who see and speak truth.
 
 Like @JonxeHart I have looked for this word and I am thankful someone gave me its name.
 
@@ -21,9 +21,9 @@ I actually had a wonderful therapist who beleived me.
 
 The person who didn't was my partner.
 
-They forced me to start treatment for depression instead of accepting my Autistic qualities. _**
+They forced me to start treatment for depression instead of accepting my Autistic qualities. 
 
-i**_ am so glad to finally be where I belong.
+I am so glad to finally be where I belong.
 
 Morning the loss of a loved one is not depression. It is pain that can only be processed and let go of, hopefully, with time. 
 
